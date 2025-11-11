@@ -5,6 +5,8 @@ app_description = "Weclome User"
 app_email = "reab74@gmail.com"
 app_license = "mit"
 
+app_include_js = ["/assets/navbar_welcome/js/navbar_welcome.js"]
+
 # Apps
 # ------------------
 
